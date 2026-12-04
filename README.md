@@ -6,7 +6,8 @@ Flipper Zero app - 12 digit immobilizer PIN calculator for Nissan-Renault vehicl
 Open the glove box and look up at the ceiling (top inside surface). You'll see
 a sticker with 12 hex code.
 Also check: back panel of glove box, driver's door lock.
-<img width="754" height="617" alt="nissan-glove-box-pin-code-calculator-1-1649865618" src="https://github.com/user-attachments/assets/5e39f0c0-cb76-4f37-ad5d-8479a383bb0d" />
+
+![nissan](https://github.com/user-attachments/assets/5e39f0c0-cb76-4f37-ad5d-8479a383bb0d)
 
 ## Supported models
 
