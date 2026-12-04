@@ -7,8 +7,6 @@ Open the glove box and look up at the ceiling (top inside surface). You'll see
 a sticker with 12 hex code.
 Also check: back panel of glove box, driver's door lock.
 
-![nissan](https://github.com/user-attachments/assets/5e39f0c0-cb76-4f37-ad5d-8479a383bb0d)
-
 ## Supported models
 
 Any Nissan-Renault B platform vehicle with 12-hex glove box label:
