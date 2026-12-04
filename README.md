@@ -1,2 +1,28 @@
-# nissan_glovebox
-Flipper Zero app for Nissan-Renault PIN from 12-hex glovebox label
+# Nissan GBox
+Flipper Zero app - 12 digit immobilizer PIN calculator for Nissan-Renault vehicles.
+
+## Where to find the code
+
+Open the glove box and look up at the ceiling (top inside surface). You'll see
+a sticker with 12 hex code.
+Also check: back panel of glove box, driver's door lock.
+
+
+## Supported models
+
+Any Nissan-Renault B platform vehicle with 12-hex glove box label:
+
+Micra K12, Note E11, Tiida C11,
+Latio, Cube, Sylphy G11, Livina,
+Wingroad, NV200, Juke F15,
+Clio III, Modus.
+
+Rule: 12 hex on label = works.
+Any other lenght = doesn't.
+
+## Disclaimer
+This tool is provided for educational and research purposes only. 
+
+## Version history
+ - 1.0 - Initial release
+
