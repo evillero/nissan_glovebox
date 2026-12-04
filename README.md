@@ -1,5 +1,5 @@
 # Nissan GBox
-Flipper Zero app - 12 digit immobilizer PIN calculator for Nissan-Renault vehicles.
+Flipper Zero app for Nissan-Renault immo PIN from 12-hex glovebox label
 
 ## Where to find the code
 
