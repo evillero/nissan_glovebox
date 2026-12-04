@@ -1,0 +1,16 @@
+App(
+    appid="nissan_glovebox",
+    name="Nissan GBox",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="nissan_glovebox_app",
+    requires=[
+        "gui","storage"
+    ],
+    order=10,
+    fap_icon="app.png",
+    fap_category="Tools",
+    fap_icon_assets="assets",
+    fap_description="Nissan-Renault PIN from 12-hex glovebox label",
+    fap_author="@evillero",
+    fap_version="1.0",
+)
